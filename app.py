@@ -116,3 +116,6 @@ if uploaded_file:
 
         st.chat_message("user").markdown(query)
         st.chat_message("assistant").markdown(response.text)
+
+
+# resume-gemini-rag

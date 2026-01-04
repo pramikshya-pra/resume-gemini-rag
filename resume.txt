@@ -1,0 +1,237 @@
+Pramikshya Pokharel
+
+Data Scientist | IT Student
+
+📍 Nepal
+📧 pramikshya@email.com
+
+📞 +977-98XXXXXXXX
+🔗 LinkedIn: linkedin.com/in/pramikshya
+🔗 GitHub: github.com/pramikshya
+
+PROFESSIONAL SUMMARY
+
+Detail-oriented IT student and Data Scientist with strong foundations in machine learning, data analysis, and statistical modeling. Experienced in working with structured and unstructured data, developing predictive models, and building end-to-end data science solutions. Adept at Python, SQL, data visualization, and real-world business problem solving. Passionate about leveraging data to drive insights and decision-making.
+
+CORE SKILLS
+Programming & Tools
+
+Python (Pandas, NumPy, Scikit-learn)
+
+SQL (MySQL, PostgreSQL)
+
+R (Basic)
+
+Git & GitHub
+
+Jupyter Notebook, VS Code
+
+Data Science & ML
+
+Data Cleaning & Preprocessing
+
+Exploratory Data Analysis (EDA)
+
+Feature Engineering
+
+Regression & Classification
+
+Time Series Forecasting
+
+Model Evaluation & Optimization
+
+Deep Learning
+
+Neural Networks
+
+CNN (Image Classification)
+
+RNN & LSTM (Time Series)
+
+TensorFlow, Keras, PyTorch (Basic)
+
+Visualization & BI
+
+Matplotlib, Seaborn
+
+Power BI
+
+Tableau (Basic)
+
+Databases & Cloud
+
+MySQL, PostgreSQL
+
+MongoDB (Basic)
+
+Streamlit
+
+Google Colab
+
+PAGE 2
+EDUCATION
+Master’s Degree in Information Technology (IT)
+
+University Name, Nepal
+📅 2023 – Present
+
+Relevant Coursework:
+
+Machine Learning
+
+Data Mining
+
+Artificial Intelligence
+
+Database Management Systems
+
+Software Engineering
+
+Big Data Analytics
+
+Bachelor’s Degree in Computer Science / IT
+
+University Name, Nepal
+📅 2019 – 2023
+
+PROFESSIONAL EXPERIENCE
+Data Scientist (Intern / Junior Role)
+
+Company Name, Nepal
+📅 Jan 2025 – Present
+
+Collected, cleaned, and analyzed large datasets to extract meaningful insights
+
+Built machine learning models for prediction and classification tasks
+
+Implemented time series forecasting models (ARIMA, LSTM)
+
+Performed feature engineering using technical indicators (RSI, MACD)
+
+Created interactive dashboards using Power BI
+
+Collaborated with cross-functional teams to solve business problems
+
+Tools Used: Python, Pandas, Scikit-learn, Power BI, SQL
+
+Data Analyst (Intern)
+
+Company Name, Nepal
+📅 Jul 2024 – Dec 2024
+
+Conducted exploratory data analysis (EDA) on business datasets
+
+Generated reports and visualizations for stakeholders
+
+Automated data cleaning processes using Python
+
+Assisted senior data scientists in model development
+
+CERTIFICATIONS
+
+Data Science with Python – Coursera
+
+Machine Learning – Udemy
+
+Power BI for Data Analytics – Microsoft
+
+Deep Learning Specialization – Coursera
+
+PAGE 3
+PROJECTS
+1. Stock Market Analysis & Prediction (RAG + ML)
+
+Technologies: Python, Pandas, Scikit-learn, LSTM, FAISS, Gemini
+
+Collected stock market data using APIs
+
+Performed EDA and feature engineering
+
+Built ML models to predict stock price direction
+
+Implemented Retrieval-Augmented Generation (RAG) for financial insights
+
+Visualized trends and predictions
+
+2. Handwritten Digit Recognition (CNN)
+
+Technologies: TensorFlow, Keras, MNIST, Streamlit
+
+Built CNN model for digit classification
+
+Achieved high accuracy on test data
+
+Deployed model using Streamlit web app
+
+3. Sales Performance Dashboard
+
+Technologies: Power BI, DAX
+
+Designed interactive dashboards
+
+Analyzed sales, profit, and regional performance
+
+Used slicers, KPIs, and charts for insights
+
+4. PDF Question Answering System (RAG)
+
+Technologies: Gemini API, FAISS, Sentence Transformers
+
+Developed RAG system to answer questions from PDFs
+
+Implemented document chunking and vector search
+
+Improved response accuracy using context retrieval
+
+TECHNICAL ACHIEVEMENTS
+
+Built end-to-end data science pipelines
+
+Improved model accuracy through feature engineering
+
+Designed scalable ML workflows
+
+Deployed AI applications using Streamlit
+
+PAGE 4
+SOFT SKILLS
+
+Analytical Thinking
+
+Problem Solving
+
+Communication Skills
+
+Team Collaboration
+
+Time Management
+
+Continuous Learning
+
+RESEARCH & ACADEMIC WORK
+
+Research on Time Series Forecasting in Financial Markets
+
+Comparative study of Traditional ML vs Deep Learning Models
+
+Academic paper on Data-Driven Decision Making
+
+EXTRA-CURRICULAR ACTIVITIES
+
+Participated in Data Science Hackathons
+
+Active contributor to GitHub projects
+
+Member of AI & Data Science Community
+
+LANGUAGES
+
+English – Fluent
+
+Nepali – Native
+
+Hindi – Conversational
+
+CAREER OBJECTIVE
+
+To secure a challenging position as a Data Scientist or Machine Learning Engineer, where I can apply my analytical skills, technical expertise, and passion for data to deliver impactful solutions and grow professionally in the IT industry.
